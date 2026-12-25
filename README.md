@@ -4,7 +4,14 @@
 
 Make a JPEG fit an upload limit, offline. One image at a time, no installation or account.
 
+[![DropFit reduces a sample image from 259.6 KB to a 49.9 KB JPEG for a 50 KB upload limit.](assets/preview-4k.png)](assets/preview-4k.png)
+
+<details>
+<summary>More screenshots</summary>
+
 <img src="assets/start.png" width="47%" alt="Drop an image into DropFit"> <img src="assets/result.png" width="47%" alt="Sample result below 50 KB">
+
+</details>
 
 ## Windows x64
 
